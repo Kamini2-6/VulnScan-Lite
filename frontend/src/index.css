@@ -1,0 +1,44 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, "Segoe UI", sans-serif;
+       background: #F5F7FA; color: #0F172A; }
+.sr-only { position: absolute; left: -9999px; }
+.banner { background: #FFF1CC; color: #5C3B00; padding: 12px 24px;
+          text-align: center; font-size: 14px; font-weight: 600; }
+.wrap { max-width: 1080px; margin: 0 auto; padding: 32px 24px;
+        display: flex; flex-direction: column; gap: 20px; }
+.brand { margin: 0; font-size: 22px; color: #0F766E; }
+.scan-form { display: flex; gap: 12px; flex-wrap: wrap; }
+.scan-form input { flex: 1; min-width: 240px; height: 48px; padding: 0 16px;
+  font-size: 16px; border: 1px solid #CBD5E1; border-radius: 10px; }
+.scan-form button { height: 48px; padding: 0 28px; font-size: 16px; font-weight: 600;
+  color: #fff; background: #0F766E; border: 0; border-radius: 10px; cursor: pointer; }
+.scan-form button:disabled { opacity: .6; cursor: wait; }
+.msg { margin: 0; font-size: 14px; color: #475569; }
+.msg.error { color: #9B1C1C; }
+.grid { display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; }
+.grid > .gauge { flex: 1; min-width: 260px; }
+.checks-col { flex: 2; min-width: 320px; }
+th, td { padding-right: 16px; }
+.card { background: #fff; border: 1px solid #E2E8F0; border-radius: 16px;
+        padding: 24px; margin-bottom: 20px; }
+.card h2 { margin: 0 0 12px; font-size: 16px; }
+.gauge { text-align: center; }
+.gauge svg { width: 220px; max-width: 100%; }
+.muted { color: #475569; } .small { font-size: 12px; margin-top: 2px; }
+.scroll { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th { text-align: left; color: #475569; padding: 8px 0; }
+td { padding: 12px 0; border-top: 1px solid #E2E8F0; vertical-align: top; }
+.right { text-align: right; }
+.pill { padding: 3px 10px; border-radius: 99px; font-weight: 600; font-size: 13px; }
+.pill.ok { background: #DCF5E7; color: #05603A; }
+.pill.bad { background: #FDE8E8; color: #9B1C1C; }
+.fix pre { margin: 0; padding: 16px; background: #0F172A; color: #E2E8F0;
+           border-radius: 10px; font-size: 13px; overflow-x: auto; }
+.report-bar { display: flex; justify-content: space-between; align-items: center;
+              gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 10px 20px; font-size: 14px; font-weight: 600;
+       color: #0F766E; background: #fff; border: 1px solid #0F766E;
+       border-radius: 10px; text-decoration: none; }
+.btn:hover { background: #F0FDFA; }
+.chart { width: 100%; min-width: 420px; height: auto; }

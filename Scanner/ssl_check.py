@@ -1,3 +1,4 @@
+import certifi
 import socket
 import ssl
 import time
@@ -14,7 +15,7 @@ FIX_CIPHER = "# Nginx\nssl_ciphers 'ECDHE+AESGCM:ECDHE+CHACHA20';"
 def run(resp: dict) -> list[Check]:
     host = urlparse(resp["url"]).hostname
     assert_public_host(host)
-    ctx = ssl.create_default_context()   # verifies chain and hostname
+    ctx = ssl.create_default_context(cafile=certifi.where())   # verifies chain and hostname
     try:
         with socket.create_connection((host, 443), timeout=10) as sock:
             with ctx.wrap_socket(sock, server_hostname=host) as s:
